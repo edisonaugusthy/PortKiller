@@ -5,7 +5,9 @@
 # PortKiller
 
 See which apps are holding your ports, and stop them safely.<br>
-A small, open-source menu bar and tray app for macOS and Windows.
+A free, open-source menu bar and tray app for macOS and Windows.
+
+[PortKiller on Mac Utility Kit](https://macutilitykit.com/products/port-killer/)
 
 [![CI](https://github.com/edisonaugusthy/PortKiller/actions/workflows/ci.yml/badge.svg)](https://github.com/edisonaugusthy/PortKiller/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/edisonaugusthy/PortKiller?label=release)](https://github.com/edisonaugusthy/PortKiller/releases/latest)
