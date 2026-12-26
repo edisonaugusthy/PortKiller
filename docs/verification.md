@@ -1,3 +1,14 @@
+# Verification — 26 December 2026
+
+## Port-first redesign
+
+The list now leads with the port number. A row opens in place as an indigo card instead of on a separate page, and Stop turns that card red. Only the interface changed (`src/main.ts`, `src/style.css`); no Rust file did, so the checks before a stop are the same.
+
+- `npm run build` (TypeScript and Vite) and `cargo fmt --check`: passed. Clippy and `cargo test` could not run on the Linux machine used for this change; CI runs them on macOS and Windows.
+- Browser demo in Chromium, macOS and Windows styles, light and dark: list, hover, open card, confirmation, Stop all, search (part of a number, a second port, no match), long list, right-click menu, settings, update, loading, empty and failed scan.
+- Scripted in the demo: the name does not move on hover; the confirmation for a two-port app lists both ports; Esc returns to the card with focus on it; Stop all lists every idle app; a single search match opens itself; opening a card low in a long list scrolls it fully into view; ↑ ↓ keep moving after a card is opened.
+- Not checked: the native windows, their glass, and VoiceOver or Narrator.
+
 # Verification — 26 November 2026 (updates that could not be installed)
 
 ## What was wrong

@@ -35,16 +35,16 @@ PortKiller isn't signed by Apple or Microsoft, so the first launch takes one ext
 
 ## What it does
 
-- **Every listening app at a glance.** One row per app: its icon, its name (the project folder when there is one, so two Node servers read as `storefront` and `api`) and its port. `+2` means it listens on more ports.
+- **Every listening app at a glance.** One row per app, port first: the port, its icon and its name (the project folder when there is one, so two Node servers read as `storefront` and `api`). `+2` means it listens on more ports.
 - **Pinned, Running and Idle.** Pinned apps stay at the top. Apps with no noticeable CPU for 30 minutes (configurable) move to Idle, largest first, with **Stop all** to free them in one go.
 - **Open or stop from the list.** Hover or select a row for **Open in browser** and **Stop**. Right-click a row for Open, Copy address, Pin, Stop and Force quit.
-- **Keyboard first.** ↑ ↓ select, ↩ details, ⌘O open, ⌘C copy, ⌘P pin, ⌘⌫ stop, ⌥⌘⌫ force quit, ⌘F search, Esc back. On Windows: Ctrl+O, Ctrl+C, Ctrl+P, Del, Ctrl+F, and Shift+F10 for the menu.
-- **One click for details.** Every port with Open and Copy, plus memory and folder.
-- **Stop with confidence.** Confirmations name every port that will be freed. On macOS, Stop asks the app to quit and Option-click forces it; on Windows, End task ends it.
+- **Keyboard first.** ↑ ↓ select, ↩ open or close, ⌘O open, ⌘C copy, ⌘P pin, ⌘⌫ stop, ⌥⌘⌫ force quit, ⌘F search, Esc back. On Windows: Ctrl+O, Ctrl+C, Ctrl+P, Del, Ctrl+F, and Shift+F10 for the menu.
+- **One click for details.** A row opens in place: every port with Open and Copy, its folder and memory, Stop and Pin.
+- **Stop with confidence.** The confirmation takes the app's place in the list and names every port that will be freed. On macOS, Stop asks the app to quit and Option-click forces it; on Windows, End task ends it.
 - **Docker containers, one by one.** Ports published by Docker containers show as one row per container (`storefront/db`, `minio`), not one Docker row. Stop runs `docker stop` on that container only; Docker and your other containers keep running. Works with Docker Desktop, OrbStack, Colima and Rancher Desktop.
-- **Search anything.** Start typing or press ⌘F / Ctrl+F to filter by port, app, project or PID.
+- **Search anything.** Start typing or press ⌘F / Ctrl+F to filter by port, app, project or PID. A single match opens by itself.
 - **Looks native.** Liquid Glass on macOS 26, Acrylic on Windows 11, light and dark, and solid colors when transparency is reduced.
-- **Light on resources.** No dock icon and no background timers. The window is created when you open it and destroyed when you close it. About 23 KB of JavaScript.
+- **Light on resources.** No dock icon and no background timers. The window is created when you open it and destroyed when you close it. About 24 KB of JavaScript.
 
 ## Safety
 
